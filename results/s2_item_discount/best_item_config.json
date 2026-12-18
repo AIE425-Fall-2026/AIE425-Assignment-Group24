@@ -1,0 +1,6 @@
+{
+  "measure": "adjusted_cosine",
+  "beta": 40,
+  "k": 5,
+  "criterion": "lowest validation MAE (coverage identical for all settings)"
+}

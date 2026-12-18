@@ -1,0 +1,51 @@
+method,id,group,pct_top10_kept_train_fit_to_train
+item,52,popular,80.0
+item,151,popular,90.0
+item,210,popular,80.0
+item,231,popular,40.0
+item,330,popular,80.0
+item,569,popular,50.0
+item,618,popular,70.0
+item,772,popular,70.0
+item,818,popular,50.0
+item,998,popular,30.0
+item,4770,rare,50.0
+item,6570,rare,70.0
+item,6646,rare,50.0
+item,7412,rare,60.0
+item,7688,rare,50.0
+item,9179,rare,80.0
+item,9443,rare,60.0
+item,9474,rare,70.0
+item,9717,rare,50.0
+item,9766,rare,50.0
+user,39089,target user,30.0
+user,47151,target user,40.0
+user,41753,target user,20.0
+user,24391,target user,50.0
+user,41762,target user,20.0
+user,46027,target user,30.0
+user,52133,target user,40.0
+user,44649,target user,30.0
+user,26806,target user,40.0
+user,27706,target user,20.0
+user,13548,target user,50.0
+user,17840,target user,60.0
+user,40124,target user,30.0
+user,13499,target user,70.0
+user,46714,target user,30.0
+user,6934,target user,30.0
+user,32741,target user,30.0
+user,14008,target user,30.0
+user,32102,target user,30.0
+user,14696,target user,50.0
+user,11069,target user,20.0
+user,1909,target user,40.0
+user,18343,target user,60.0
+user,12258,target user,30.0
+user,44499,target user,50.0
+user,6104,target user,50.0
+user,24647,target user,30.0
+user,26622,target user,80.0
+user,50356,target user,20.0
+user,25781,target user,30.0

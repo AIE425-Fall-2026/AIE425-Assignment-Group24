@@ -1,0 +1,16 @@
+﻿# AIE425 Assignment 1 - Group 24
+# Ahmed Marwan Salman Hussien (222100171), Wael Ahmed Mohamed Maamon Elzuhairy (222101888), Mohamed Yasser Mohamed Hamdy Fares (222101451)
+# install with:  pip install -r requirements.txt
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+numpy==2.5.5
+packaging==26.4
+pandas==3.1.2
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+scipy==1.18.1
+tzdata==2026.6

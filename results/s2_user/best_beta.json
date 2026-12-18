@@ -1,0 +1,9 @@
+{
+  "raw_cosine": 5,
+  "mean_centered_cosine": 40,
+  "pearson": 40,
+  "best_overall": {
+    "measure": "mean_centered_cosine",
+    "beta": 40
+  }
+}

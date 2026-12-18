@@ -1,0 +1,2 @@
+measure,beta,k,val_MAE,test_MAE
+mean_centered_cosine,40,40,0.609131262237794,0.5769841143993204

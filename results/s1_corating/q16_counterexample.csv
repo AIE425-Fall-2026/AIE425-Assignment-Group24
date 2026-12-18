@@ -1,0 +1,3 @@
+case,ratings_u,ratings_v,n_corated,raw_cosine
+2 co-rated books,"[5, 4]","[5, 4]",2,1.0
+3 co-rated books,"[5, 4, 5]","[5, 4, 1]",3,0.8736977528572242

@@ -1,0 +1,5 @@
+part,ratings,percent
+train,4781208,80.0
+train_fit,3824978,64.0
+val,956230,16.0
+test,1195271,20.0

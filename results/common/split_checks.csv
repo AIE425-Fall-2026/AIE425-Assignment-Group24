@@ -1,0 +1,21 @@
+status,check,detail
+PASS,train and test have no rating in common,
+PASS,train + test = all ratings,(4781208 + 1195271 = 5976479)
+PASS,train_fit and val have no rating in common,
+PASS,train_fit + val = train,
+PASS,test users all in train,
+PASS,test books all in train,
+PASS,val users all in train_fit,
+PASS,val books all in train_fit,
+PASS,all ratings between 1 and 5,
+PASS,no missing values,
+PASS,every user has 15-25% of ratings in test,"(min 0.182, mean 0.200, max 0.217)"
+PASS,overall test share is 20%,(0.2000)
+PASS,split is reproducible (seed 425),
+PASS,30 target users,
+PASS,no target user repeated,
+PASS,"10 low, 10 medium, 10 high",
+PASS,every target has >= 20 train ratings (recounted),(min 52)
+PASS,every target has >= 10 test ratings (recounted),(min 13)
+PASS,saved counts match the files,
+PASS,groups are in order low < medium < high,"(low 65-99, medium 105-122, high 123-150)"

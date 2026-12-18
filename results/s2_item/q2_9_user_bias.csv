@@ -1,0 +1,6 @@
+quantity,value
+total variance of ratings,0.9825090991267116
+variance left after removing each user's mean,0.7819120566380907
+variance left after removing each item's mean,0.9059700103965034
+share explained by user means (%),20.41681269587412
+share explained by item means (%),7.790165892431822

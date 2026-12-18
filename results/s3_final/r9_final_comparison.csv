@@ -1,0 +1,6 @@
+configuration,MAE,RMSE,coverage_%,compared_per_prediction,total_pairs,similarity_seconds_30_targets,memory_GiB,limitation,NP@10_%
+Global user-based CF,0.5769841143993202,0.7511839353191484,100.0,53423.0,1427035176.0,19.750377899967134,21.26487922668457,slowest and largest similarity matrix; neighbors rest on few shared books,100.0
+Global item-based CF,0.5729741864758524,0.7850331478053417,100.0,9999.0,49995000.0,19.10822343826294,0.7450580596923828,higher RMSE; weak for rare books; time is for the 559 books of the test pairs,
+"Strict clustering, K = 10",0.5983343438594693,0.7694273453002883,100.0,6893.766666666666,167405268.0,2.7963250000029802,2.494930922985077,keeps only 12.3% of the best neighbors; needs K-means offline,12.333333333333334
+"Relaxed clustering, K = 10, r = 2",0.5971959824097773,0.7680559115191149,100.0,20416.2,167405268.0,7.371272925173621,2.494930922985077,"searches 2 nearby clusters, so about 3 times the strict cost for almost the same MAE",30.0
+"Relaxed clustering, K = 10, r = 5",0.59646232662137,0.7675502932694998,100.0,20416.2,167405268.0,7.371272925173621,2.494930922985077,"searches 2 nearby clusters, so about 3 times the strict cost for almost the same MAE",44.0

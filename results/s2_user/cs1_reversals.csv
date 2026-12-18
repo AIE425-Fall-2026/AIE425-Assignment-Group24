@@ -1,0 +1,16 @@
+target,top1_of,neighbor,n_common,rank_raw,rank_mean_centered,rank_pearson
+26806,raw_cosine,37132,7,1,4812,2
+26806,mean_centered_cosine,8718,4,11,1,not positive
+26806,pearson,6166,7,17377,10695,1
+44499,raw_cosine,11875,9,1,1,not positive
+44499,mean_centered_cosine,11875,9,1,1,not positive
+44499,pearson,23522,10,5668,3094,1
+6934,raw_cosine,37939,14,1,not positive,not positive
+6934,mean_centered_cosine,36540,11,2,1,not positive
+6934,pearson,17647,12,19963,16611,1
+11069,raw_cosine,1416,5,1,2915,3
+11069,mean_centered_cosine,9698,4,10,1,not positive
+11069,pearson,19941,6,6430,18029,1
+39089,raw_cosine,7443,9,1,8482,1
+39089,mean_centered_cosine,36017,7,15,1,not positive
+39089,pearson,7443,9,1,8482,1

@@ -1,0 +1,3 @@
+method,coverage_%,n_predicted,n_requested,MAE_own_predictions,RMSE_own_predictions,MAE_common_pairs,RMSE_common_pairs,n_common_pairs
+"user-based (mean_centered_cosine, beta=40, k=40)",99.49664429530202,1186,1192,0.6241011068291821,0.8166213502280414,0.6241011068291821,0.8166213502280414,1186
+"item-based (adjusted cosine, beta=40, k=5)",100.0,1192,1192,0.6225528587194368,0.8515915463207305,0.6257023672795688,0.8537429389187506,1186

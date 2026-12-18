@@ -1,0 +1,5 @@
+method / pairs,requested,predicted,coverage_%,MAE,RMSE
+"user-based (best config), all its pairs",662,662,100.0,0.5769841143993192,0.7511839353191481
+"item-based, all its pairs",662,662,100.0,0.6362315058036396,0.8041450197068437
+"user-based, common pairs only",662,662,100.0,0.5769841143993192,0.7511839353191481
+"item-based, common pairs only",662,662,100.0,0.6362315058036396,0.8041450197068437
